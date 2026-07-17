@@ -1,0 +1,1902 @@
+[
+  {
+    "Timestamp": "2026-07-17T12:26:16.1445605+09:00",
+    "Practice": "arise sati",
+    "Before": {
+      "Focus": 50,
+      "Calmness": 50,
+      "HindranceLevel": 0,
+      "Mindfulness": 50,
+      "InsightLevel": 0,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 0,
+        "dhamma_vicaya": 0,
+        "viriya": 0,
+        "piti": 0,
+        "passaddhi": 0,
+        "samadhi": 0,
+        "upekkha": 0
+      }
+    },
+    "After": {
+      "Focus": 48,
+      "Calmness": 48,
+      "HindranceLevel": 2,
+      "Mindfulness": 60,
+      "InsightLevel": 0,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 11,
+        "dhamma_vicaya": 1,
+        "viriya": 0,
+        "piti": 0,
+        "passaddhi": 2,
+        "samadhi": 2,
+        "upekkha": 0
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1447643+09:00",
+    "Practice": "arise sati",
+    "Before": {
+      "Focus": 48,
+      "Calmness": 48,
+      "HindranceLevel": 2,
+      "Mindfulness": 60,
+      "InsightLevel": 0,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 11,
+        "dhamma_vicaya": 1,
+        "viriya": 0,
+        "piti": 0,
+        "passaddhi": 2,
+        "samadhi": 2,
+        "upekkha": 0
+      }
+    },
+    "After": {
+      "Focus": 50,
+      "Calmness": 48,
+      "HindranceLevel": 0,
+      "Mindfulness": 70,
+      "InsightLevel": 0,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 23,
+        "dhamma_vicaya": 2,
+        "viriya": 1,
+        "piti": 0,
+        "passaddhi": 4,
+        "samadhi": 2,
+        "upekkha": 1
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1448189+09:00",
+    "Practice": "arise sati",
+    "Before": {
+      "Focus": 50,
+      "Calmness": 48,
+      "HindranceLevel": 0,
+      "Mindfulness": 70,
+      "InsightLevel": 0,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 23,
+        "dhamma_vicaya": 2,
+        "viriya": 1,
+        "piti": 0,
+        "passaddhi": 4,
+        "samadhi": 2,
+        "upekkha": 1
+      }
+    },
+    "After": {
+      "Focus": 50,
+      "Calmness": 48,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 0,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 35,
+        "dhamma_vicaya": 3,
+        "viriya": 3,
+        "piti": 1,
+        "passaddhi": 5,
+        "samadhi": 3,
+        "upekkha": 2
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1448484+09:00",
+    "Practice": "awaken dhamma_vicaya",
+    "Before": {
+      "Focus": 50,
+      "Calmness": 48,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 0,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 35,
+        "dhamma_vicaya": 3,
+        "viriya": 3,
+        "piti": 1,
+        "passaddhi": 5,
+        "samadhi": 3,
+        "upekkha": 2
+      }
+    },
+    "After": {
+      "Focus": 49,
+      "Calmness": 47,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 10,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 36,
+        "dhamma_vicaya": 15,
+        "viriya": 4,
+        "piti": 3,
+        "passaddhi": 6,
+        "samadhi": 3,
+        "upekkha": 3
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1448735+09:00",
+    "Practice": "awaken dhamma_vicaya",
+    "Before": {
+      "Focus": 49,
+      "Calmness": 47,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 10,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 36,
+        "dhamma_vicaya": 15,
+        "viriya": 4,
+        "piti": 3,
+        "passaddhi": 6,
+        "samadhi": 3,
+        "upekkha": 3
+      }
+    },
+    "After": {
+      "Focus": 50,
+      "Calmness": 48,
+      "HindranceLevel": 2,
+      "Mindfulness": 80,
+      "InsightLevel": 20,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 37,
+        "dhamma_vicaya": 25,
+        "viriya": 5,
+        "piti": 3,
+        "passaddhi": 6,
+        "samadhi": 4,
+        "upekkha": 3
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1448945+09:00",
+    "Practice": "awaken dhamma_vicaya",
+    "Before": {
+      "Focus": 50,
+      "Calmness": 48,
+      "HindranceLevel": 2,
+      "Mindfulness": 80,
+      "InsightLevel": 20,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 37,
+        "dhamma_vicaya": 25,
+        "viriya": 5,
+        "piti": 3,
+        "passaddhi": 6,
+        "samadhi": 4,
+        "upekkha": 3
+      }
+    },
+    "After": {
+      "Focus": 49,
+      "Calmness": 49,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 38,
+        "dhamma_vicaya": 36,
+        "viriya": 7,
+        "piti": 3,
+        "passaddhi": 8,
+        "samadhi": 6,
+        "upekkha": 4
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1449204+09:00",
+    "Practice": "awaken viriya",
+    "Before": {
+      "Focus": 49,
+      "Calmness": 49,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 38,
+        "dhamma_vicaya": 36,
+        "viriya": 7,
+        "piti": 3,
+        "passaddhi": 8,
+        "samadhi": 6,
+        "upekkha": 4
+      }
+    },
+    "After": {
+      "Focus": 58,
+      "Calmness": 50,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 40,
+        "dhamma_vicaya": 36,
+        "viriya": 19,
+        "piti": 4,
+        "passaddhi": 9,
+        "samadhi": 7,
+        "upekkha": 5
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1449425+09:00",
+    "Practice": "awaken viriya",
+    "Before": {
+      "Focus": 58,
+      "Calmness": 50,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 40,
+        "dhamma_vicaya": 36,
+        "viriya": 19,
+        "piti": 4,
+        "passaddhi": 9,
+        "samadhi": 7,
+        "upekkha": 5
+      }
+    },
+    "After": {
+      "Focus": 69,
+      "Calmness": 49,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 41,
+        "dhamma_vicaya": 37,
+        "viriya": 30,
+        "piti": 4,
+        "passaddhi": 10,
+        "samadhi": 7,
+        "upekkha": 6
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1449666+09:00",
+    "Practice": "awaken piti",
+    "Before": {
+      "Focus": 69,
+      "Calmness": 49,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 41,
+        "dhamma_vicaya": 37,
+        "viriya": 30,
+        "piti": 4,
+        "passaddhi": 10,
+        "samadhi": 7,
+        "upekkha": 6
+      }
+    },
+    "After": {
+      "Focus": 68,
+      "Calmness": 59,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 43,
+        "dhamma_vicaya": 38,
+        "viriya": 31,
+        "piti": 15,
+        "passaddhi": 10,
+        "samadhi": 7,
+        "upekkha": 6
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1449887+09:00",
+    "Practice": "awaken piti",
+    "Before": {
+      "Focus": 68,
+      "Calmness": 59,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 43,
+        "dhamma_vicaya": 38,
+        "viriya": 31,
+        "piti": 15,
+        "passaddhi": 10,
+        "samadhi": 7,
+        "upekkha": 6
+      }
+    },
+    "After": {
+      "Focus": 67,
+      "Calmness": 69,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 44,
+        "dhamma_vicaya": 40,
+        "viriya": 31,
+        "piti": 26,
+        "passaddhi": 12,
+        "samadhi": 8,
+        "upekkha": 7
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1450102+09:00",
+    "Practice": "awaken piti",
+    "Before": {
+      "Focus": 67,
+      "Calmness": 69,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 44,
+        "dhamma_vicaya": 40,
+        "viriya": 31,
+        "piti": 26,
+        "passaddhi": 12,
+        "samadhi": 8,
+        "upekkha": 7
+      }
+    },
+    "After": {
+      "Focus": 68,
+      "Calmness": 80,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 45,
+        "dhamma_vicaya": 42,
+        "viriya": 33,
+        "piti": 37,
+        "passaddhi": 13,
+        "samadhi": 10,
+        "upekkha": 9
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1450345+09:00",
+    "Practice": "awaken passaddhi",
+    "Before": {
+      "Focus": 68,
+      "Calmness": 80,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 45,
+        "dhamma_vicaya": 42,
+        "viriya": 33,
+        "piti": 37,
+        "passaddhi": 13,
+        "samadhi": 10,
+        "upekkha": 9
+      }
+    },
+    "After": {
+      "Focus": 66,
+      "Calmness": 82,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 46,
+        "dhamma_vicaya": 43,
+        "viriya": 34,
+        "piti": 37,
+        "passaddhi": 24,
+        "samadhi": 11,
+        "upekkha": 10
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1450568+09:00",
+    "Practice": "awaken passaddhi",
+    "Before": {
+      "Focus": 66,
+      "Calmness": 82,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 46,
+        "dhamma_vicaya": 43,
+        "viriya": 34,
+        "piti": 37,
+        "passaddhi": 24,
+        "samadhi": 11,
+        "upekkha": 10
+      }
+    },
+    "After": {
+      "Focus": 66,
+      "Calmness": 84,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 48,
+        "dhamma_vicaya": 45,
+        "viriya": 34,
+        "piti": 37,
+        "passaddhi": 35,
+        "samadhi": 11,
+        "upekkha": 11
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1450815+09:00",
+    "Practice": "awaken samadhi",
+    "Before": {
+      "Focus": 66,
+      "Calmness": 84,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 48,
+        "dhamma_vicaya": 45,
+        "viriya": 34,
+        "piti": 37,
+        "passaddhi": 35,
+        "samadhi": 11,
+        "upekkha": 11
+      }
+    },
+    "After": {
+      "Focus": 87,
+      "Calmness": 82,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 50,
+        "dhamma_vicaya": 45,
+        "viriya": 34,
+        "piti": 38,
+        "passaddhi": 37,
+        "samadhi": 21,
+        "upekkha": 12
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1451035+09:00",
+    "Practice": "awaken samadhi",
+    "Before": {
+      "Focus": 87,
+      "Calmness": 82,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 50,
+        "dhamma_vicaya": 45,
+        "viriya": 34,
+        "piti": 38,
+        "passaddhi": 37,
+        "samadhi": 21,
+        "upekkha": 12
+      }
+    },
+    "After": {
+      "Focus": 100,
+      "Calmness": 82,
+      "HindranceLevel": 2,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 51,
+        "dhamma_vicaya": 46,
+        "viriya": 34,
+        "piti": 39,
+        "passaddhi": 38,
+        "samadhi": 32,
+        "upekkha": 12
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1451281+09:00",
+    "Practice": "awaken upekkha",
+    "Before": {
+      "Focus": 100,
+      "Calmness": 82,
+      "HindranceLevel": 2,
+      "Mindfulness": 80,
+      "InsightLevel": 30,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 51,
+        "dhamma_vicaya": 46,
+        "viriya": 34,
+        "piti": 39,
+        "passaddhi": 38,
+        "samadhi": 32,
+        "upekkha": 12
+      }
+    },
+    "After": {
+      "Focus": 99,
+      "Calmness": 100,
+      "HindranceLevel": 2,
+      "Mindfulness": 80,
+      "InsightLevel": 50,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 53,
+        "dhamma_vicaya": 47,
+        "viriya": 34,
+        "piti": 39,
+        "passaddhi": 40,
+        "samadhi": 33,
+        "upekkha": 22
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1451498+09:00",
+    "Practice": "awaken upekkha",
+    "Before": {
+      "Focus": 99,
+      "Calmness": 100,
+      "HindranceLevel": 2,
+      "Mindfulness": 80,
+      "InsightLevel": 50,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 53,
+        "dhamma_vicaya": 47,
+        "viriya": 34,
+        "piti": 39,
+        "passaddhi": 40,
+        "samadhi": 33,
+        "upekkha": 22
+      }
+    },
+    "After": {
+      "Focus": 99,
+      "Calmness": 100,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 55,
+        "dhamma_vicaya": 47,
+        "viriya": 35,
+        "piti": 41,
+        "passaddhi": 41,
+        "samadhi": 33,
+        "upekkha": 32
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1451725+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 99,
+      "Calmness": 100,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 55,
+        "dhamma_vicaya": 47,
+        "viriya": 35,
+        "piti": 41,
+        "passaddhi": 41,
+        "samadhi": 33,
+        "upekkha": 32
+      }
+    },
+    "After": {
+      "Focus": 100,
+      "Calmness": 98,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 56,
+        "dhamma_vicaya": 49,
+        "viriya": 37,
+        "piti": 42,
+        "passaddhi": 42,
+        "samadhi": 34,
+        "upekkha": 32
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1451988+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 100,
+      "Calmness": 98,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 56,
+        "dhamma_vicaya": 49,
+        "viriya": 37,
+        "piti": 42,
+        "passaddhi": 42,
+        "samadhi": 34,
+        "upekkha": 32
+      }
+    },
+    "After": {
+      "Focus": 100,
+      "Calmness": 99,
+      "HindranceLevel": 6,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 57,
+        "dhamma_vicaya": 50,
+        "viriya": 37,
+        "piti": 43,
+        "passaddhi": 43,
+        "samadhi": 35,
+        "upekkha": 33
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1452205+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 100,
+      "Calmness": 99,
+      "HindranceLevel": 6,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 57,
+        "dhamma_vicaya": 50,
+        "viriya": 37,
+        "piti": 43,
+        "passaddhi": 43,
+        "samadhi": 35,
+        "upekkha": 33
+      }
+    },
+    "After": {
+      "Focus": 100,
+      "Calmness": 97,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 58,
+        "dhamma_vicaya": 52,
+        "viriya": 38,
+        "piti": 43,
+        "passaddhi": 43,
+        "samadhi": 35,
+        "upekkha": 33
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1452533+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 100,
+      "Calmness": 97,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 58,
+        "dhamma_vicaya": 52,
+        "viriya": 38,
+        "piti": 43,
+        "passaddhi": 43,
+        "samadhi": 35,
+        "upekkha": 33
+      }
+    },
+    "After": {
+      "Focus": 99,
+      "Calmness": 95,
+      "HindranceLevel": 6,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 60,
+        "dhamma_vicaya": 53,
+        "viriya": 39,
+        "piti": 44,
+        "passaddhi": 44,
+        "samadhi": 37,
+        "upekkha": 34
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1452774+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 99,
+      "Calmness": 95,
+      "HindranceLevel": 6,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 60,
+        "dhamma_vicaya": 53,
+        "viriya": 39,
+        "piti": 44,
+        "passaddhi": 44,
+        "samadhi": 37,
+        "upekkha": 34
+      }
+    },
+    "After": {
+      "Focus": 97,
+      "Calmness": 97,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 61,
+        "dhamma_vicaya": 53,
+        "viriya": 40,
+        "piti": 45,
+        "passaddhi": 45,
+        "samadhi": 38,
+        "upekkha": 35
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1453011+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 97,
+      "Calmness": 97,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 61,
+        "dhamma_vicaya": 53,
+        "viriya": 40,
+        "piti": 45,
+        "passaddhi": 45,
+        "samadhi": 38,
+        "upekkha": 35
+      }
+    },
+    "After": {
+      "Focus": 98,
+      "Calmness": 95,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 62,
+        "dhamma_vicaya": 55,
+        "viriya": 41,
+        "piti": 45,
+        "passaddhi": 46,
+        "samadhi": 39,
+        "upekkha": 36
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1453271+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 98,
+      "Calmness": 95,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 62,
+        "dhamma_vicaya": 55,
+        "viriya": 41,
+        "piti": 45,
+        "passaddhi": 46,
+        "samadhi": 39,
+        "upekkha": 36
+      }
+    },
+    "After": {
+      "Focus": 96,
+      "Calmness": 94,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 62,
+        "dhamma_vicaya": 56,
+        "viriya": 43,
+        "piti": 46,
+        "passaddhi": 47,
+        "samadhi": 39,
+        "upekkha": 37
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1453498+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 96,
+      "Calmness": 94,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 62,
+        "dhamma_vicaya": 56,
+        "viriya": 43,
+        "piti": 46,
+        "passaddhi": 47,
+        "samadhi": 39,
+        "upekkha": 37
+      }
+    },
+    "After": {
+      "Focus": 98,
+      "Calmness": 96,
+      "HindranceLevel": 8,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 63,
+        "dhamma_vicaya": 58,
+        "viriya": 44,
+        "piti": 47,
+        "passaddhi": 49,
+        "samadhi": 40,
+        "upekkha": 39
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1453748+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 98,
+      "Calmness": 96,
+      "HindranceLevel": 8,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 63,
+        "dhamma_vicaya": 58,
+        "viriya": 44,
+        "piti": 47,
+        "passaddhi": 49,
+        "samadhi": 40,
+        "upekkha": 39
+      }
+    },
+    "After": {
+      "Focus": 97,
+      "Calmness": 97,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 64,
+        "dhamma_vicaya": 59,
+        "viriya": 44,
+        "piti": 48,
+        "passaddhi": 50,
+        "samadhi": 42,
+        "upekkha": 41
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1453969+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 97,
+      "Calmness": 97,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 64,
+        "dhamma_vicaya": 59,
+        "viriya": 44,
+        "piti": 48,
+        "passaddhi": 50,
+        "samadhi": 42,
+        "upekkha": 41
+      }
+    },
+    "After": {
+      "Focus": 99,
+      "Calmness": 97,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 65,
+        "dhamma_vicaya": 61,
+        "viriya": 45,
+        "piti": 50,
+        "passaddhi": 51,
+        "samadhi": 43,
+        "upekkha": 42
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1454187+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 99,
+      "Calmness": 97,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 65,
+        "dhamma_vicaya": 61,
+        "viriya": 45,
+        "piti": 50,
+        "passaddhi": 51,
+        "samadhi": 43,
+        "upekkha": 42
+      }
+    },
+    "After": {
+      "Focus": 100,
+      "Calmness": 98,
+      "HindranceLevel": 8,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 66,
+        "dhamma_vicaya": 61,
+        "viriya": 46,
+        "piti": 51,
+        "passaddhi": 53,
+        "samadhi": 45,
+        "upekkha": 44
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1454542+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 100,
+      "Calmness": 98,
+      "HindranceLevel": 8,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 66,
+        "dhamma_vicaya": 61,
+        "viriya": 46,
+        "piti": 51,
+        "passaddhi": 53,
+        "samadhi": 45,
+        "upekkha": 44
+      }
+    },
+    "After": {
+      "Focus": 99,
+      "Calmness": 97,
+      "HindranceLevel": 6,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 67,
+        "dhamma_vicaya": 61,
+        "viriya": 47,
+        "piti": 52,
+        "passaddhi": 54,
+        "samadhi": 45,
+        "upekkha": 46
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.145486+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 99,
+      "Calmness": 97,
+      "HindranceLevel": 6,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 67,
+        "dhamma_vicaya": 61,
+        "viriya": 47,
+        "piti": 52,
+        "passaddhi": 54,
+        "samadhi": 45,
+        "upekkha": 46
+      }
+    },
+    "After": {
+      "Focus": 97,
+      "Calmness": 99,
+      "HindranceLevel": 8,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 68,
+        "dhamma_vicaya": 61,
+        "viriya": 49,
+        "piti": 53,
+        "passaddhi": 55,
+        "samadhi": 46,
+        "upekkha": 48
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.145512+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 97,
+      "Calmness": 99,
+      "HindranceLevel": 8,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 68,
+        "dhamma_vicaya": 61,
+        "viriya": 49,
+        "piti": 53,
+        "passaddhi": 55,
+        "samadhi": 46,
+        "upekkha": 48
+      }
+    },
+    "After": {
+      "Focus": 98,
+      "Calmness": 98,
+      "HindranceLevel": 9,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 69,
+        "dhamma_vicaya": 63,
+        "viriya": 51,
+        "piti": 53,
+        "passaddhi": 56,
+        "samadhi": 47,
+        "upekkha": 49
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1455374+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 98,
+      "Calmness": 98,
+      "HindranceLevel": 9,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 69,
+        "dhamma_vicaya": 63,
+        "viriya": 51,
+        "piti": 53,
+        "passaddhi": 56,
+        "samadhi": 47,
+        "upekkha": 49
+      }
+    },
+    "After": {
+      "Focus": 96,
+      "Calmness": 100,
+      "HindranceLevel": 9,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 70,
+        "dhamma_vicaya": 63,
+        "viriya": 53,
+        "piti": 53,
+        "passaddhi": 56,
+        "samadhi": 47,
+        "upekkha": 50
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1455633+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 96,
+      "Calmness": 100,
+      "HindranceLevel": 9,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 70,
+        "dhamma_vicaya": 63,
+        "viriya": 53,
+        "piti": 53,
+        "passaddhi": 56,
+        "samadhi": 47,
+        "upekkha": 50
+      }
+    },
+    "After": {
+      "Focus": 95,
+      "Calmness": 98,
+      "HindranceLevel": 6,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 71,
+        "dhamma_vicaya": 64,
+        "viriya": 54,
+        "piti": 55,
+        "passaddhi": 58,
+        "samadhi": 48,
+        "upekkha": 51
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1455931+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 95,
+      "Calmness": 98,
+      "HindranceLevel": 6,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 71,
+        "dhamma_vicaya": 64,
+        "viriya": 54,
+        "piti": 55,
+        "passaddhi": 58,
+        "samadhi": 48,
+        "upekkha": 51
+      }
+    },
+    "After": {
+      "Focus": 94,
+      "Calmness": 99,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 72,
+        "dhamma_vicaya": 65,
+        "viriya": 55,
+        "piti": 56,
+        "passaddhi": 58,
+        "samadhi": 50,
+        "upekkha": 52
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1456227+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 94,
+      "Calmness": 99,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 72,
+        "dhamma_vicaya": 65,
+        "viriya": 55,
+        "piti": 56,
+        "passaddhi": 58,
+        "samadhi": 50,
+        "upekkha": 52
+      }
+    },
+    "After": {
+      "Focus": 92,
+      "Calmness": 98,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 74,
+        "dhamma_vicaya": 65,
+        "viriya": 55,
+        "piti": 58,
+        "passaddhi": 59,
+        "samadhi": 51,
+        "upekkha": 52
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1456527+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 92,
+      "Calmness": 98,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 74,
+        "dhamma_vicaya": 65,
+        "viriya": 55,
+        "piti": 58,
+        "passaddhi": 59,
+        "samadhi": 51,
+        "upekkha": 52
+      }
+    },
+    "After": {
+      "Focus": 94,
+      "Calmness": 96,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 75,
+        "dhamma_vicaya": 66,
+        "viriya": 56,
+        "piti": 59,
+        "passaddhi": 61,
+        "samadhi": 52,
+        "upekkha": 54
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1456791+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 94,
+      "Calmness": 96,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 75,
+        "dhamma_vicaya": 66,
+        "viriya": 56,
+        "piti": 59,
+        "passaddhi": 61,
+        "samadhi": 52,
+        "upekkha": 54
+      }
+    },
+    "After": {
+      "Focus": 93,
+      "Calmness": 94,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 76,
+        "dhamma_vicaya": 68,
+        "viriya": 57,
+        "piti": 61,
+        "passaddhi": 61,
+        "samadhi": 53,
+        "upekkha": 55
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1457074+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 93,
+      "Calmness": 94,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 76,
+        "dhamma_vicaya": 68,
+        "viriya": 57,
+        "piti": 61,
+        "passaddhi": 61,
+        "samadhi": 53,
+        "upekkha": 55
+      }
+    },
+    "After": {
+      "Focus": 95,
+      "Calmness": 96,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 77,
+        "dhamma_vicaya": 69,
+        "viriya": 58,
+        "piti": 61,
+        "passaddhi": 62,
+        "samadhi": 53,
+        "upekkha": 57
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1457344+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 95,
+      "Calmness": 96,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 77,
+        "dhamma_vicaya": 69,
+        "viriya": 58,
+        "piti": 61,
+        "passaddhi": 62,
+        "samadhi": 53,
+        "upekkha": 57
+      }
+    },
+    "After": {
+      "Focus": 93,
+      "Calmness": 98,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 77,
+        "dhamma_vicaya": 70,
+        "viriya": 60,
+        "piti": 63,
+        "passaddhi": 63,
+        "samadhi": 53,
+        "upekkha": 58
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1457602+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 93,
+      "Calmness": 98,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 77,
+        "dhamma_vicaya": 70,
+        "viriya": 60,
+        "piti": 63,
+        "passaddhi": 63,
+        "samadhi": 53,
+        "upekkha": 58
+      }
+    },
+    "After": {
+      "Focus": 92,
+      "Calmness": 100,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 78,
+        "dhamma_vicaya": 72,
+        "viriya": 60,
+        "piti": 65,
+        "passaddhi": 63,
+        "samadhi": 54,
+        "upekkha": 59
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1457927+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 92,
+      "Calmness": 100,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 78,
+        "dhamma_vicaya": 72,
+        "viriya": 60,
+        "piti": 65,
+        "passaddhi": 63,
+        "samadhi": 54,
+        "upekkha": 59
+      }
+    },
+    "After": {
+      "Focus": 94,
+      "Calmness": 100,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 79,
+        "dhamma_vicaya": 73,
+        "viriya": 60,
+        "piti": 66,
+        "passaddhi": 64,
+        "samadhi": 54,
+        "upekkha": 60
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1458158+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 94,
+      "Calmness": 100,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 79,
+        "dhamma_vicaya": 73,
+        "viriya": 60,
+        "piti": 66,
+        "passaddhi": 64,
+        "samadhi": 54,
+        "upekkha": 60
+      }
+    },
+    "After": {
+      "Focus": 95,
+      "Calmness": 99,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 80,
+        "dhamma_vicaya": 74,
+        "viriya": 60,
+        "piti": 67,
+        "passaddhi": 65,
+        "samadhi": 56,
+        "upekkha": 61
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1458431+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 95,
+      "Calmness": 99,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 80,
+        "dhamma_vicaya": 74,
+        "viriya": 60,
+        "piti": 67,
+        "passaddhi": 65,
+        "samadhi": 56,
+        "upekkha": 61
+      }
+    },
+    "After": {
+      "Focus": 96,
+      "Calmness": 100,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 82,
+        "dhamma_vicaya": 76,
+        "viriya": 61,
+        "piti": 67,
+        "passaddhi": 65,
+        "samadhi": 56,
+        "upekkha": 62
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1458704+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 96,
+      "Calmness": 100,
+      "HindranceLevel": 0,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 82,
+        "dhamma_vicaya": 76,
+        "viriya": 61,
+        "piti": 67,
+        "passaddhi": 65,
+        "samadhi": 56,
+        "upekkha": 62
+      }
+    },
+    "After": {
+      "Focus": 97,
+      "Calmness": 98,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 83,
+        "dhamma_vicaya": 77,
+        "viriya": 61,
+        "piti": 69,
+        "passaddhi": 66,
+        "samadhi": 58,
+        "upekkha": 63
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.145899+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 97,
+      "Calmness": 98,
+      "HindranceLevel": 1,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 83,
+        "dhamma_vicaya": 77,
+        "viriya": 61,
+        "piti": 69,
+        "passaddhi": 66,
+        "samadhi": 58,
+        "upekkha": 63
+      }
+    },
+    "After": {
+      "Focus": 95,
+      "Calmness": 100,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 83,
+        "dhamma_vicaya": 78,
+        "viriya": 62,
+        "piti": 70,
+        "passaddhi": 66,
+        "samadhi": 60,
+        "upekkha": 64
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1459236+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 95,
+      "Calmness": 100,
+      "HindranceLevel": 3,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 83,
+        "dhamma_vicaya": 78,
+        "viriya": 62,
+        "piti": 70,
+        "passaddhi": 66,
+        "samadhi": 60,
+        "upekkha": 64
+      }
+    },
+    "After": {
+      "Focus": 94,
+      "Calmness": 99,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 84,
+        "dhamma_vicaya": 78,
+        "viriya": 62,
+        "piti": 71,
+        "passaddhi": 67,
+        "samadhi": 62,
+        "upekkha": 65
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1459457+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 94,
+      "Calmness": 99,
+      "HindranceLevel": 5,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 84,
+        "dhamma_vicaya": 78,
+        "viriya": 62,
+        "piti": 71,
+        "passaddhi": 67,
+        "samadhi": 62,
+        "upekkha": 65
+      }
+    },
+    "After": {
+      "Focus": 92,
+      "Calmness": 100,
+      "HindranceLevel": 8,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 85,
+        "dhamma_vicaya": 78,
+        "viriya": 62,
+        "piti": 72,
+        "passaddhi": 68,
+        "samadhi": 63,
+        "upekkha": 66
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1459698+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 92,
+      "Calmness": 100,
+      "HindranceLevel": 8,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 85,
+        "dhamma_vicaya": 78,
+        "viriya": 62,
+        "piti": 72,
+        "passaddhi": 68,
+        "samadhi": 63,
+        "upekkha": 66
+      }
+    },
+    "After": {
+      "Focus": 90,
+      "Calmness": 99,
+      "HindranceLevel": 10,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 85,
+        "dhamma_vicaya": 78,
+        "viriya": 64,
+        "piti": 72,
+        "passaddhi": 69,
+        "samadhi": 64,
+        "upekkha": 68
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1459916+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 90,
+      "Calmness": 99,
+      "HindranceLevel": 10,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 85,
+        "dhamma_vicaya": 78,
+        "viriya": 64,
+        "piti": 72,
+        "passaddhi": 69,
+        "samadhi": 64,
+        "upekkha": 68
+      }
+    },
+    "After": {
+      "Focus": 88,
+      "Calmness": 98,
+      "HindranceLevel": 10,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 86,
+        "dhamma_vicaya": 78,
+        "viriya": 66,
+        "piti": 73,
+        "passaddhi": 69,
+        "samadhi": 65,
+        "upekkha": 69
+      }
+    }
+  },
+  {
+    "Timestamp": "2026-07-17T12:26:16.1460159+09:00",
+    "Practice": "observe dhamma impermanence",
+    "Before": {
+      "Focus": 88,
+      "Calmness": 98,
+      "HindranceLevel": 10,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 86,
+        "dhamma_vicaya": 78,
+        "viriya": 66,
+        "piti": 73,
+        "passaddhi": 69,
+        "samadhi": 65,
+        "upekkha": 69
+      }
+    },
+    "After": {
+      "Focus": 88,
+      "Calmness": 98,
+      "HindranceLevel": 9,
+      "Mindfulness": 80,
+      "InsightLevel": 70,
+      "State": 0,
+      "BojjhangaLevels": {
+        "sati": 86,
+        "dhamma_vicaya": 79,
+        "viriya": 67,
+        "piti": 74,
+        "passaddhi": 69,
+        "samadhi": 67,
+        "upekkha": 70
+      }
+    }
+  }
+]
